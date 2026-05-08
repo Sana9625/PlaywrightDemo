@@ -1,0 +1,485 @@
+<testsuites id="" name="" tests="28" failures="3" skipped="0" errors="0" time="57.436093">
+<testsuite name="codeGen.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="19.719" errors="0">
+<testcase name="test" classname="codeGen.spec.js" time="19.719">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\codeGen-test-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\codeGen-test-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\codeGen-test-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="dropdown.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="10.419" errors="0">
+<testcase name="dropdown" classname="dropdown.spec.js" time="10.419">
+<system-out>
+<![CDATA[value from dropdown using loop Select State
+value from dropdown using loop Andhra Pradesh
+value from dropdown using loop Arunachal Pradesh
+value from dropdown using loop Assam
+value from dropdown using loop Bihar
+value from dropdown using loop Chhattisgarh
+value from dropdown using loop Goa
+value from dropdown using loop Gujarat
+value from dropdown using loop Haryana
+value from dropdown using loop Himachal Pradesh
+value from dropdown using loop Jammu and Kashmir
+value from dropdown using loop Jharkhand
+value from dropdown using loop Karnataka
+value from dropdown using loop Kerala
+value from dropdown using loop Madhya Pradesh
+value from dropdown using loop Maharashtra
+value from dropdown using loop Manipur
+value from dropdown using loop Meghalaya
+value from dropdown using loop Mizoram
+value from dropdown using loop Nagaland
+value from dropdown using loop Odisha
+value from dropdown using loop Punjab
+value from dropdown using loop Rajasthan
+
+[[ATTACHMENT|test-results\dropdown-dropdown-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\dropdown-dropdown-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\dropdown-dropdown-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="example.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="2" failures="0" skipped="0" time="18.869" errors="0">
+<testcase name="has title" classname="example.spec.js" time="8.45">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\example-has-title-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\example-has-title-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\example-has-title-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="get started link" classname="example.spec.js" time="10.419">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\example-get-started-link-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\example-get-started-link-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\example-get-started-link-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="fileupload.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="10.304" errors="0">
+<testcase name="mouse hover" classname="fileupload.spec.js" time="10.304">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\fileupload-mouse-hover-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\fileupload-mouse-hover-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\fileupload-mouse-hover-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="google.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="7.669" errors="0">
+<testcase name="verify application title" classname="google.spec.js" time="7.669">
+<system-out>
+<![CDATA[URL is https://www.google.com/
+Title is Google
+
+[[ATTACHMENT|test-results\google-verify-application-title-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\google-verify-application-title-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\google-verify-application-title-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="handleAlerts.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="3" failures="0" skipped="0" time="29.84" errors="0">
+<testcase name="Alert" classname="handleAlerts.spec.js" time="8.459">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleAlerts-Alert-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\handleAlerts-Alert-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\handleAlerts-Alert-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="confirm" classname="handleAlerts.spec.js" time="13.485">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleAlerts-confirm-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\handleAlerts-confirm-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\handleAlerts-confirm-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Prompt" classname="handleAlerts.spec.js" time="7.896">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleAlerts-Prompt-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\handleAlerts-Prompt-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\handleAlerts-Prompt-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="handleAutoSuggestion.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="2" failures="0" skipped="0" time="33.314" errors="0">
+<testcase name="mouse hover using keyboard" classname="handleAutoSuggestion.spec.js" time="16.863">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleAutoSuggestion-mouse-hover-using-keyboard-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\handleAutoSuggestion-mouse-hover-using-keyboard-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\handleAutoSuggestion-mouse-hover-using-keyboard-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="mouse hover using loop" classname="handleAutoSuggestion.spec.js" time="16.451">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleAutoSuggestion-mouse-hover-using-loop-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\handleAutoSuggestion-mouse-hover-using-loop-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\handleAutoSuggestion-mouse-hover-using-loop-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="handleFrame.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="19.371" errors="0">
+<testcase name="Alert" classname="handleFrame.spec.js" time="19.371">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleFrame-Alert-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\handleFrame-Alert-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\handleFrame-Alert-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="handleWindow.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="13.869" errors="0">
+<testcase name="working with multiple tabs" classname="handleWindow.spec.js" time="13.869">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleWindow-working-with-multiple-tabs-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\handleWindow-working-with-multiple-tabs-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="keyboardEvent.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="13.873" errors="0">
+<testcase name="mouse hover" classname="keyboardEvent.spec.js" time="13.873">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\keyboardEvent-mouse-hover-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\keyboardEvent-mouse-hover-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\keyboardEvent-mouse-hover-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="1" skipped="0" time="22.668" errors="0">
+<testcase name="login" classname="login.spec.js" time="22.668">
+<system-out>
+<![CDATA[[33m940[39m
+[33m730[39m
+
+[[ATTACHMENT|test-results\login-login-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\login-login-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\login-login-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\login-login-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
+<![CDATA[  [chromium] › login.spec.js:4:1 › login ───────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /dashboard/
+    Received string:  "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        9 × unexpected value "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"
+
+
+      10 |     await page.locator('//input[@placeholder="Password"]').type("admin1234", {delay:200})
+      11 |     await page.getByRole("button", {name:'Login'}).click()
+    > 12 |     await expect(page).toHaveURL(/dashboard/)
+         |                        ^
+      13 |
+      14 |     await page.getByAltText("profile picture").first().click()
+      15 |     await page.getByText("Logout").click()
+        at C:\Playwright\PlaywrightByVideo\tests\login.spec.js:12:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\login-login-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\login-login-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\login-login-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\login-login-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\login-login-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="loginApplication.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.284" errors="0">
+<testcase name="login using pom" classname="loginApplication.spec.js" time="3.284">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\loginApplication-login-using-pom-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\loginApplication-login-using-pom-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\loginApplication-login-using-pom-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="loginJson.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="4" failures="0" skipped="0" time="10.459" errors="0">
+<testcase name="Data Driven Login Test › Login with users 1 › login" classname="loginJson.spec.js" time="2.626">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-1-login-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-1-login-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-1-login-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Data Driven Login Test › Login with users 2 › login" classname="loginJson.spec.js" time="2.843">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-2-login-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-2-login-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-2-login-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Data Driven Login Test › Login with users 3 › login" classname="loginJson.spec.js" time="2.574">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-3-login-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-3-login-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-3-login-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Data Driven Login Test › Login with users 4 › login" classname="loginJson.spec.js" time="2.416">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-4-login-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-4-login-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\loginJson-Data-Driven-Login-Test-Login-with-users-4-login-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="mouseHover.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="7.118" errors="0">
+<testcase name="mouse hover" classname="mouseHover.spec.js" time="7.118">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\mouseHover-mouse-hover-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\mouseHover-mouse-hover-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\mouseHover-mouse-hover-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="sampleTest.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="5" failures="1" skipped="0" time="6.622" errors="0">
+<testcase name="My first test" classname="sampleTest.spec.js" time="1.389">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\sampleTest-My-first-test-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\sampleTest-My-first-test-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\sampleTest-My-first-test-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="My second test" classname="sampleTest.spec.js" time="1.411">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\sampleTest-My-second-test-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\sampleTest-My-second-test-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\sampleTest-My-second-test-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\sampleTest-My-second-test-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › sampleTest.spec.js:7:1 › My second test ─────────────────────────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 201
+    Received: 100
+
+       6 |
+       7 | test('My second test', async({page})=>{
+    >  8 |     expect(100).toBe(201)
+         |                 ^
+       9 | })
+      10 |
+      11 | test('My third test', async({page})=>{
+        at C:\Playwright\PlaywrightByVideo\tests\sampleTest.spec.js:8:17
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\sampleTest-My-second-test-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\sampleTest-My-second-test-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\sampleTest-My-second-test-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\sampleTest-My-second-test-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\sampleTest-My-second-test-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="My third test" classname="sampleTest.spec.js" time="1.532">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\sampleTest-My-third-test-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\sampleTest-My-third-test-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\sampleTest-My-third-test-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="My fourth test" classname="sampleTest.spec.js" time="1.269">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\sampleTest-My-fourth-test-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\sampleTest-My-fourth-test-chromium\test-finished-2.png]]
+
+[[ATTACHMENT|test-results\sampleTest-My-fourth-test-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\sampleTest-My-fourth-test-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="My fifth test" classname="sampleTest.spec.js" time="1.021">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\sampleTest-My-fifth-test-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\sampleTest-My-fifth-test-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\sampleTest-My-fifth-test-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="verifyErrorMessage.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="0" skipped="0" time="9.648" errors="0">
+<testcase name="verify error message" classname="verifyErrorMessage.spec.js" time="9.648">
+<system-out>
+<![CDATA[Error message is Invalid credentials
+
+[[ATTACHMENT|test-results\verifyErrorMessage-verify-error-message-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\verifyErrorMessage-verify-error-message-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\verifyErrorMessage-verify-error-message-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="waitForLoadState.spec.js" timestamp="2026-05-07T13:48:28.817Z" hostname="chromium" tests="1" failures="1" skipped="0" time="2.28" errors="0">
+<testcase name="working with multiple tabs" classname="waitForLoadState.spec.js" time="2.28">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\waitForLoadState-working-with-multiple-tabs-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\waitForLoadState-working-with-multiple-tabs-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\waitForLoadState-working-with-multiple-tabs-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › waitForLoadState.spec.js:3:1 › working with multiple tabs ───────────────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 9
+    Received: 10
+
+      10 |     await page.waitForLoadState("networkidle")
+      11 |     const count=await page.locator("//input[@type='checkbox']").count()
+    > 12 |     expect(count).toBe(9)
+         |                   ^
+      13 |     
+      14 | })
+        at C:\Playwright\PlaywrightByVideo\tests\waitForLoadState.spec.js:12:19
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\waitForLoadState-working-with-multiple-tabs-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\waitForLoadState-working-with-multiple-tabs-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\waitForLoadState-working-with-multiple-tabs-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\waitForLoadState-working-with-multiple-tabs-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>
